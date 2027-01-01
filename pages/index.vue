@@ -1,5 +1,5 @@
 <template>
   <main>
-    <h1>Top_トップページ</h1>
+    <h1>Top_______トップページ</h1>
   </main>
 </template>
